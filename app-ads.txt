@@ -1,1 +1,2 @@
 google.com, pub-8829865898068131, DIRECT, f08c47fec0942fa0
+google.com, pub-6627271756749300, DIRECT, f08c47fec0942fa0
